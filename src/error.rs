@@ -1,6 +1,5 @@
 use std::error::Error;
 use std::num::ParseIntError;
-use std::string::ParseError;
 use std::{fmt, io};
 
 use crate::cli::error::CliError;
@@ -68,12 +67,6 @@ impl Error for CordError {
 impl From<io::Error> for CordError {
     fn from(err: io::Error) -> Self {
         Self::new(CordErrorKind::Io, err)
-    }
-}
-
-impl From<ParseError> for CordError {
-    fn from(err: ParseError) -> Self {
-        Self::new(CordErrorKind::Parse, err)
     }
 }
 
