@@ -52,7 +52,7 @@ jobs:
           npm install -g @semantic-release/git
           npm install -g @semantic-release/github
           npm install -g @semantic-release/exec
-          npm install -g conventional-changelog-conventionalcommits
+          npm install -g conventional-changelog-conventionalcommits@9
           npm install -g @semantic-release-cargo/semantic-release-cargo
           npm install -g semantic-release-export-data
           npx semantic-release --dry-run --repository-url https://github.com/vyfor/cord.nvim
@@ -242,7 +242,7 @@ jobs:
           npm install -g @semantic-release/git
           npm install -g @semantic-release/github
           npm install -g @semantic-release/exec
-          npm install -g conventional-changelog-conventionalcommits
+          npm install -g conventional-changelog-conventionalcommits@9
           npm install -g @semantic-release-cargo/semantic-release-cargo
           npm install -g semantic-release-export-data
           npx semantic-release --repository-url https://github.com/vyfor/cord.nvim
