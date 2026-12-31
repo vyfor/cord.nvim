@@ -241,7 +241,7 @@ M.validate = async.wrap(function(config)
       if ty == 'path' and type(val) == 'string' then
         r.value = normalize_path(val):await()
       elseif ty == 'glob' and type(val) == 'string' then
-        local ok, result = pcall(vim.fn.glob2regpat, val)
+        local ok, result = pcall(function() return vim.fn.glob2regpat(vim.fs.normalize(val)) end)
         if ok then
           r.value = result
         else
